@@ -1,0 +1,5 @@
+{
+  "name": "Electric Circuit Lab",
+  "description": "Interactive simulation for comparing light bulb brightness based on battery connection types (Series vs. Parallel).",
+  "requestFramePermissions": []
+}
